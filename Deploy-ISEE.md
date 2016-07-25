@@ -8,6 +8,5 @@
 * [Zip-archive](https://github.com/fortdam/isee/archive/master.zip)
 
 
-### Install the required packages with run command
+### Install the required packages with run command (under the directory of source code)
 > npm install
-under the directory of source code
