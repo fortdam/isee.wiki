@@ -3,7 +3,11 @@
 * Nodejs (Download from [here](https://nodejs.org/), using LTS)
 
 ## Deploy
-###  Download the source code from git or zip
+### Download the source code from git or zip
 * [Git](https://github.com/fortdam/isee.git)
 * [Zip-archive](https://github.com/fortdam/isee/archive/master.zip)
 
+
+### Install the required packages with run command
+> npm install
+under the directory of source code
