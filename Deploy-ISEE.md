@@ -14,3 +14,8 @@
 # Start ISEE
 Run command (from install_DIR/isee_server)
 > ./run.sh
+
+When you see the command line below, it indicates the server is launched successfully
+> isee_server:server Listening on port 3000 +0ms
+
+Probe the server with opening the [link](http://localhost:3000) in the browser to check 
