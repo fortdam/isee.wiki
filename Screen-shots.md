@@ -16,6 +16,6 @@
 
 # Performance Summary
 ## Perf data through SW versions
-[[http://www.tangzm.com/picture_cache/github/isee_perf1.png]]
+[[http://www.tangzm.com/picture_cache/github/isee_perf_1.png]]
 ## Perf data for a SW version
-[[http://www.tangzm.com/picture_cache/github/isee_perf2.png]]
+[[http://www.tangzm.com/picture_cache/github/isee_perf_2.png]]
